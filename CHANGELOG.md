@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.2](https://github.com/Running-Coach-App/running-coach-app/releases/tag/v0.6.2) - 2026-11-30
+
+`REL-09`. Nothing a runner sees has changed since `0.6.1`: this release carries the build-tool update and the sprint's documentation. Upgrading from `0.6.1` is optional, and installs over it, keeping the saved runs.
+
+### Added
+
+- `docs/user-acceptance-tests.md`, with the three journeys the `Customer` checks on the deployed build: a hands-off pocket session stopped by voice, the time, distance, and pace asked aloud, and the usage-data opt-out checked through the export.
+
+### Changed
+
+- The Gradle wrapper is at 9.9.2 ([#284](https://github.com/Running-Coach-App/running-coach-app/pull/284)). The signed release build was built on it before this tag, because the checks on a pull request build only the debug variant.
+
 ## [0.6.1](https://github.com/Running-Coach-App/running-coach-app/releases/tag/v0.6.1) - 2026-11-21
 
 The release that ships everything listed under 0.6.0. The install note there applies here: uninstall `v0.5.0` or earlier first.
