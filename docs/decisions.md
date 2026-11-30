@@ -406,3 +406,13 @@ Do not hear a question while the coach is speaking. The runner asks after the li
 - **Made by:** Team
 - **Source:** [#250](https://github.com/Running-Coach-App/running-coach-app/issues/250)
 - **Why:** the recogniser stayed open while the speaker talked, so the coach transcribed its own stats line as a runner's question. Closing it for the length of a spoken line stops that. A question asked during the line is missed; hearing the coach compete with itself was worse.
+
+## DEC-041
+
+Do not count the `Customer` as a `UT-01` respondent. Run the study with other runners and show him that report.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 meeting report](https://github.com/Running-Coach-App/running-coach-app/blob/main/reports/week-09/meeting-report.md#previous-open-questions)
+- **Why:** in Telegram on 2026-11-28 he asked someone other than himself to try the app and go through the usability study, because he proposed the features and is biased. As the `Customer` he wants that report from real users, to see whether the ideas are right or wrong, which direction to take, and whether the project has merit. The same morning he cancelled the Sprint 9 review while travelling and said he would reinstall the app and do his best to give an honest opinion as a user, separately from the counted study.
