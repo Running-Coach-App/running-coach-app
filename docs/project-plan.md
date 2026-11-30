@@ -153,6 +153,7 @@ The `Customer` sees a runner start, question, and stop a coached session without
 - **Checked UATs:** None. The Sprint 9 review did not take place, so [`UAT-01` to `UAT-03`](user-acceptance-tests.md#the-tests) were not run; the [Week 9 report](https://github.com/Running-Coach-App/running-coach-app/blob/main/reports/week-09/README.md#deviations) records why.
 
 Each test's result, and the sprint of its last check, is in the [Quality Requirement Testing Plan](#quality-requirement-testing-plan).
+
 ### SPRINT-10
 
 Provisional goal: The `Customer` takes over the released product on a tagged build, with the three acceptance tests checked on the deployed release and every open limitation written down.
