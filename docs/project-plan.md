@@ -143,9 +143,17 @@ The `Customer` sees a runner start, question, and stop a coached session without
 - **Due:** 2026-11-29
 - **Sprint Backlog:** [the issues scheduled into SPRINT-09](https://github.com/Running-Coach-App/running-coach-app/milestone/7)
 - **Planned Velocity:** 13, from the `Story Points` of the two stories scheduled into this sprint: [US-01](https://github.com/Running-Coach-App/running-coach-app/issues/37) 5 and [US-04](https://github.com/Running-Coach-App/running-coach-app/issues/40) 8. They are the stories the three acceptance tests exercise: `UAT-01` and `UAT-03` check `US-01`'s hands-off session, and `UAT-02` checks `US-04`'s spoken answer.
+- **Actual Velocity:** 0. Neither story was accepted: the Sprint 9 review did not take place, so no acceptance test ran against either. Both, and every other unfinished `SPRINT-09` issue, return to the unscheduled product backlog, open and with their priorities, for `SPRINT-10`'s planning.
 - Backlog order: the acceptance tests and the review first ([#286](https://github.com/Running-Coach-App/running-coach-app/issues/286), [#287](https://github.com/Running-Coach-App/running-coach-app/issues/287), [#288](https://github.com/Running-Coach-App/running-coach-app/issues/288)), because everything the sprint reports depends on them; then the `UT-01` sessions with participants other than the `Customer` ([#255](https://github.com/Running-Coach-App/running-coach-app/issues/255)), which he asked for in writing on 2026-11-28 instead of taking part himself; then the release and the report. The `SPRINT-08` carry-overs stay in the sprint, with [#251](https://github.com/Running-Coach-App/running-coach-app/issues/251)'s stationary-distance criterion and [#219](https://github.com/Running-Coach-App/running-coach-app/issues/219)'s Pixel 8 pocket failure as the two that bear on `UAT-01`.
 
 #### REL-09
+
+- **Released:** [v0.6.2](https://github.com/Running-Coach-App/running-coach-app/releases/tag/v0.6.2) on 2026-11-30. Nothing a runner sees changed since `v0.6.1`; the release carries the Gradle 9.9.2 update and the sprint's documentation.
+- **Checked QRs:** None. The `UT-01` sessions behind [`QR-09`](quality-requirements/qr/QR-09.md) ran, but no main-task outcome was observed, so it has no result; [`QR-07`](quality-requirements/qr/QR-07.md) did not run.
+
+Each test's result, and the sprint of its last check, is in the [Quality Requirement Testing Plan](#quality-requirement-testing-plan).
+
+- **Checked UATs:** None. The Sprint 9 review did not take place, so [`UAT-01` to `UAT-03`](user-acceptance-tests.md#the-tests) were not run; the [Week 9 report](https://github.com/Running-Coach-App/running-coach-app/blob/main/reports/week-09/README.md#deviations) records why.
 
 ### SPRINT-10
 
