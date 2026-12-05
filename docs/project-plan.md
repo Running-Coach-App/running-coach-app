@@ -156,9 +156,12 @@ Each test's result, and the sprint of its last check, is in the [Quality Require
 
 ### SPRINT-10
 
-Provisional goal: The `Customer` takes over the released product on a tagged build, with the three acceptance tests checked on the deployed release and every open limitation written down.
+The `Customer` receives the final release, `REL-10`, as a signed build with a handoff package that tells him how to install, build and deploy it, what the acceptance tests found, and what it still cannot do.
 
 - **Due:** 2026-12-06
+- **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/Running-Coach-App/running-coach-app/milestone/8)
+- **Planned Velocity:** 0. No user story is scheduled: the sprint prepares the handoff and finishes the release, the final report and the reflection, as the course recommends for the last sprint. `US-01` and `US-04` stay in the product backlog, because only a review with the `Customer` could accept them.
+- Backlog order: the README rewrite and the Week 10 report placeholder ([#317](https://github.com/Running-Coach-App/running-coach-app/issues/317), [#315](https://github.com/Running-Coach-App/running-coach-app/issues/315)), so the new README's link resolves; then `REL-10` ([#312](https://github.com/Running-Coach-App/running-coach-app/issues/312)), because the handoff and the acceptance tests need the tagged build; then `handoff.md` and the review ([#313](https://github.com/Running-Coach-App/running-coach-app/issues/313)) with the acceptance tests ([#314](https://github.com/Running-Coach-App/running-coach-app/issues/314)); then the retrospective, the AI usage report and the reflection ([#319](https://github.com/Running-Coach-App/running-coach-app/issues/319), [#320](https://github.com/Running-Coach-App/running-coach-app/issues/320), [#316](https://github.com/Running-Coach-App/running-coach-app/issues/316)); and the final repository state last ([#318](https://github.com/Running-Coach-App/running-coach-app/issues/318)).
 
 #### REL-10
 
