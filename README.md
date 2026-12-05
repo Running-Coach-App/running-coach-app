@@ -25,8 +25,9 @@ Being plain about this is quicker than letting you find out:
 
 - **There is no training plan yet.** The project is building towards a coach that adapts a plan to
   the runs you actually did and explains why it changed. That is not in the app today.
-- **No heart rate, no watch, no sign-in, no cloud, and no export.** Your runs live on that one
-  phone and go nowhere.
+- **No heart rate, no watch, no sign-in and no cloud.** Your runs live on that one phone. The only
+  way out is the export on the **Profile** screen, which hands the app's record file to the share
+  sheet when you choose to send it to someone.
 - **Pocket use is not reliable on every phone yet.** On a Pixel 8, spoken commands went unanswered
   and the volume keys did nothing, so the phone had to come out. That is being worked on in
   [#219](https://github.com/Running-Coach-App/running-coach-app/issues/219) and
@@ -34,6 +35,11 @@ Being plain about this is quicker than letting you find out:
   honest thing on this page.
 - **A twelve-minute run cost about 6% of one phone's battery**, which is more than it should.
   [#222](https://github.com/Running-Coach-App/running-coach-app/issues/222).
+- **A phone lying still can still gain a few metres of distance** from GPS drift. A fix in `v0.6.1`
+  cut a still phone's 516 m to 0 m in four of five tests, but one still logged about 8 m.
+  [#251](https://github.com/Running-Coach-App/running-coach-app/issues/251).
+- **Wind, traffic and music in your ears have not been tested.** The coach stops listening while it
+  speaks, so ask your question after it has finished.
 
 ## Install it
 
@@ -100,8 +106,8 @@ whole process from a clean checkout.
    not available yet. It says so once rather than repeating it.
 4. Ask it something out loud — "what's my pace" — and it answers. Ask it something unrelated and it
    will tell you to get on with the run.
-5. Tap **Stop** when you are done. The coach reads back what you did, and the run appears under
-   **History**.
+5. Say "Stop", or tap **Stop** on the screen or the lock screen, when you are done. The coach reads
+   back what you did, and the run appears under **History**.
 
 ## Check it yourself
 
@@ -124,21 +130,22 @@ is about.
 The requirement behind it is [`QR-08`](docs/quality-requirements/qr/QR-08.md), and the
 research behind what it checks is [`docs/research/play-store-quality.md`](docs/research/play-store-quality.md).
 
-## For the course
+## Build it, or serve it to your own phones
 
-**Team 4**, ITPD course, Innopolis University, autumn 2026. This is coursework, and the
-documentation is part of what is marked.
-
-- Current week's report: [reports/week-07/README.md](reports/week-07/README.md)
-- Maintained documentation: [docs/](docs/)
-  - [Alternatives](docs/research/alternatives.md)
-  - [Comparison](docs/research/comparison.md)
-  - [Gap analysis](docs/research/gap-analysis.md)
-  - [Value proposition](docs/research/value-proposition.md)
-  - [Play Store quality](docs/research/play-store-quality.md)
-- Documentation site:
-  [https://running-coach-app.github.io/running-coach-app/](https://running-coach-app.github.io/running-coach-app/)
+- [docs/setup.md](docs/setup.md) takes a clean checkout to a running app: the prerequisites, the
+  build, the configuration and the checks.
+- [docs/deployment.md](docs/deployment.md) is the runbook for serving the APK from a server of your
+  own, as the team did on its university VM, and for cutting a signed release.
+- The full documentation is on the
+  [documentation site](https://running-coach-app.github.io/running-coach-app/), and the work still
+  open is on the [Issues page](https://github.com/Running-Coach-App/running-coach-app/issues).
 
 ## Licence
 
 [MIT](LICENSE)
+
+## Course information
+
+**Running Coach App**, Team 4. The product was built for the IT Product Development (ITPD) course
+at Innopolis University in autumn 2026. The final report is
+[reports/week-10/README.md](reports/week-10/README.md).
