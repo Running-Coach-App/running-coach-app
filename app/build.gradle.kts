@@ -33,8 +33,8 @@ android {
         applicationId = "app.runningcoach"
         minSdk = 26
         targetSdk = 35
-        versionCode = 8
-        versionName = "0.6.2"
+        versionCode = 9
+        versionName = "0.6.3"
         buildConfigField("String", "COLLECTOR_URL", "\"$collectorUrl\"")
         buildConfigField("String", "DOWNLOAD_URL", "\"$downloadUrl\"")
         buildConfigField("boolean", "USABILITY_BUILD", "false")
