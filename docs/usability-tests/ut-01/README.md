@@ -255,9 +255,9 @@ A durable consent is collected before every counted session, on the template in 
 | The recordings | the team's cloud recordings folder | the team and the instructors |
 | This record, the surveys, the consent template, the sanitized session notes, the results, the images | this repository | anyone |
 
-The private repository is [`Running-Coach-App/running-coach-app-usability-data`](https://github.com/Running-Coach-App/running-coach-app-usability-data). It is private, it holds text only, and the team and the course instructors are its readers. Its link needs authentication, so the link check excludes it, with the reason recorded beside the exclusion in `.lycheeignore`. The recordings folder is a team-owned cloud folder, linked from the private repository and from the Moodle submission rather than from any public file, because its link is an access grant. It has to sit on an account that can share with people outside its own domain, since the course instructors are outside every team member's, and that constraint is what decides which account owns it rather than who volunteers.
+**Deleted on DELETION_DATE.** The private usability-data repository, its history, the recordings folder, the questionnaire responses and every local copy the team held were deleted on DELETION_DATE, as the course requires at Submission 10. The table above says where each item lived until then. What remains is the sanitized public record: [the results](results.md), [the session notes](sessions/README.md), the surveys and the consent template.
 
-**Retention.** The private repository, its history, and the recordings are deleted after the course is graded. The sanitized public record — this file, the surveys, the consent template, the session notes, the results, and the images — stays.
+**Retention.** The sanitized public record — this file, the surveys, the consent template, the session notes, the results, and the images — stays.
 
 No participant's name, email address, phone number, address, or any free text they wrote or said is committed to this repository, in any file, at any point.
 
