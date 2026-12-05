@@ -165,6 +165,10 @@ The `Customer` receives the final release, `REL-10`, as a signed build with a ha
 
 #### REL-10
 
+- **Released:** [v0.6.3](https://github.com/Running-Coach-App/running-coach-app/releases/tag/v0.6.3) on 2026-12-05, the final release and the minimum viable product. Nothing a runner sees changed since `v0.6.2`; it carries the Gradle 9.9.3 and Android Gradle plugin 9.5.3 updates. Product code is frozen at this tag.
+- **Checked QRs:** None. No quality requirement test ran in `SPRINT-10`.
+- **Checked UATs:** None. The Sprint 10 review and handoff did not take place, because the `Customer` declined a further meeting on Telegram on 2026-12-04, so [`UAT-01` to `UAT-03`](user-acceptance-tests.md#the-tests) were not run on this release; the [Week 10 report](https://github.com/Running-Coach-App/running-coach-app/blob/main/reports/week-10/README.md#deviations) records why.
+
 ## Progress Monitoring
 
 - Review: the team's weekly review, Thursdays at 18:00 WAT, before the soft deadline. It reads [the threshold of success](threshold-of-success.md) and tracks [risk register issue #49](https://github.com/Running-Coach-App/running-coach-app/issues/49).
