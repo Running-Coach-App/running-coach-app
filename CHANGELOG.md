@@ -16,7 +16,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The Gradle wrapper is at 9.9.3 ([#311](https://github.com/Running-Coach-App/running-coach-app/pull/311)) and the Android Gradle plugin at 9.5.3 ([#283](https://github.com/Running-Coach-App/running-coach-app/pull/283)). The signed release build was built on them before this tag.
 - The Markdown check runs `markdownlint-cli2-action` 25.1.0 ([#282](https://github.com/Running-Coach-App/running-coach-app/pull/282)).
 
-
 ## [0.6.2](https://github.com/Running-Coach-App/running-coach-app/releases/tag/v0.6.2) - 2026-11-30
 
 `REL-09`. Nothing a runner sees has changed since `0.6.1`: this release carries the build-tool update and the sprint's documentation. Upgrading from `0.6.1` is optional, and installs over it, keeping the saved runs.
