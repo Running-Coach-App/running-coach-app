@@ -255,7 +255,7 @@ A durable consent is collected before every counted session, on the template in 
 | The recordings | the team's cloud recordings folder | the team and the instructors |
 | This record, the surveys, the consent template, the sanitized session notes, the results, the images | this repository | anyone |
 
-**Deleted on DELETION_DATE.** The private usability-data repository, its history, the recordings folder, the questionnaire responses and every local copy the team held were deleted on DELETION_DATE, as the course requires at Submission 10. The table above says where each item lived until then. What remains is the sanitized public record: [the results](results.md), [the session notes](sessions/README.md), the surveys and the consent template.
+**Deleted on 2026-12-06.** The private usability-data repository, its history, the recordings folder, the questionnaire responses and every local copy the team held were deleted on 2026-12-06, as the course requires at Submission 10. The table above says where each item lived until then. What remains is the sanitized public record: [the results](results.md), [the session notes](sessions/README.md), the surveys and the consent template.
 
 **Retention.** The sanitized public record — this file, the surveys, the consent template, the session notes, the results, and the images — stays.
 

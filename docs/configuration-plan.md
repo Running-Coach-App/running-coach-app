@@ -83,7 +83,7 @@ The link checker's configuration: `lychee.toml` and `.lycheeignore`.
 - **Owner:** ObeTech1
 - **Where:** [`lychee.toml`](https://github.com/Running-Coach-App/running-coach-app/blob/main/lychee.toml) and [`.lycheeignore`](https://github.com/Running-Coach-App/running-coach-app/blob/main/.lycheeignore) at the repository root, used by [`.github/workflows/lychee.yml`](https://github.com/Running-Coach-App/running-coach-app/blob/main/.github/workflows/lychee.yml).
 - **Connections:**
-  - **Excluded** the private usability-data repository until it was deleted on DELETION_DATE; that exclusion was removed with the last link to it.
+  - **Excluded** the private usability-data repository until it was deleted on 2026-12-06; that exclusion was removed with the last link to it.
   - **Depends on** external hosts staying reachable, which is this item's main weakness: `web.archive.org` returned four spurious failures on 2026-11-18 and 2026-11-19 for links that resolve when fetched directly.
   - **Is relied on by** the usability and research documents, which cite archived copies of vendor pages.
 - **What good looks like:** Every excluded link carries a reason and a manual-check date, the list stays short, and a red link check means a link is actually broken. The last part does not hold today. The course rule is [Repository Requirements](https://github.com/inno-itpd/itpd/blob/main/requirements/repository-requirements.md).
