@@ -67,6 +67,7 @@ No goal is `Open` and none was `Dropped`.
    `**Checked UATs:**` in [`REL-10`](../../docs/project-plan.md#rel-10) is therefore `None`, and the [UAT index](../../docs/user-acceptance-tests.md#the-tests) links this declaration. The `Customer` has neither accepted nor refused the package; [`handoff.md`](../../handoff.md) records acceptance as pending.
 2. **The Sprint 9 review also did not take place,** so neither final review ran. Submission 9 records why in its [missing-review declaration](https://github.com/Running-Coach-App/running-coach-app/blob/150ebaebfba9d9446e73707f8d739b26445b553c/reports/week-09/README.md#deviations).
 3. **No story was accepted in the last two sprints.** `SPRINT-10`'s planned and actual velocity are both 0, because no story was scheduled. `US-01` and `US-04` stay in the unscheduled product backlog.
+4. **The Week 9 AI usage report was completed after Submission 9.** Submission 9 contained [`reports/week-09/ai-usage.md`](../week-09/ai-usage.md) as an empty scaffold of headings. It was written in Sprint 10 ([#295](https://github.com/Running-Coach-App/running-coach-app/issues/295)), so the [Submission 9 snapshot](https://github.com/Running-Coach-App/running-coach-app/blob/150ebaebfba9d9446e73707f8d739b26445b553c/reports/week-09/ai-usage.md) still holds the empty file.
 
 ## Privacy
 
