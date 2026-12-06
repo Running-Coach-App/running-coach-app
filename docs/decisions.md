@@ -416,3 +416,13 @@ Do not count the `Customer` as a `UT-01` respondent. Run the study with other ru
 - **Made by:** Customer
 - **Source:** [the Week 9 meeting report](https://github.com/Running-Coach-App/running-coach-app/blob/main/reports/week-09/meeting-report.md#previous-open-questions)
 - **Why:** in Telegram on 2026-11-28 he asked someone other than himself to try the app and go through the usability study, because he proposed the features and is biased. As the `Customer` he wants that report from real users, to see whether the ideas are right or wrong, which direction to take, and whether the project has merit. The same morning he cancelled the Sprint 9 review while travelling and said he would reinstall the app and do his best to give an honest opinion as a user, separately from the counted study.
+
+## DEC-042
+
+No further meeting for the Sprint 10 review and handoff. He has seen the final presentation and the final application.
+
+- **Status:** Active
+- **Date:** 2026-12-04
+- **Made by:** Customer
+- **Source:** [the Sprint 10 meeting report](https://github.com/Running-Coach-App/running-coach-app/blob/main/reports/week-10/meeting-report.md#summary)
+- **Why:** on Telegram on **2026-12-04** he said he did not see a need for another meeting after the team's final presentation and after he had seen the final version of the application. He asked each student to write a project reflection with actionable items for the next project, not only good-or-bad judgement. That is not a recorded run of `UAT-01` to `UAT-03` on `REL-10` and not an explicit accept-or-refuse of the [handoff package](https://github.com/Running-Coach-App/running-coach-app/blob/main/handoff.md); formal handoff acceptance stays pending until the team asks and records an answer.
