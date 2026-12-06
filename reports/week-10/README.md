@@ -18,7 +18,7 @@ The package is [`handoff.md`](../../handoff.md). It links the Week 9 handoff pre
 | --- | --- |
 | Released build | [`v0.6.3`](https://github.com/Running-Coach-App/running-coach-app/releases/tag/v0.6.3), protected tag on commit `91bc5be`, published 2026-12-05 with the signed `app-release.apk` |
 | Tested build | **None.** No acceptance test ran on any build at the handoff, so there is no tested tag or commit to report |
-| Deployed build | The campus VM's check against the tag is [#321](https://github.com/Running-Coach-App/running-coach-app/issues/321); its shutdown date is in the Moodle wrapper |
+| Deployed build | On 2026-12-06 the campus VM served `v0.6.3`'s signed `app-release.apk`, with a SHA-256 matching the release asset, and it installed and ran on a phone on the university network. The VM was shut down the same day after that check ([#321](https://github.com/Running-Coach-App/running-coach-app/issues/321)) |
 | Sprint 10 session | [Meeting report](meeting-report.md), recording the missing session, the earlier action points and open questions, and [the UAT outcomes](meeting-report.md#user-acceptance-tests) |
 | `Customer`'s handoff decision | **Pending.** [`DEC-042`](../../docs/decisions.md#dec-042) records the declined meeting, not an acceptance or a refusal |
 
