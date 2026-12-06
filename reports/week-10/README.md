@@ -8,6 +8,10 @@
 
 ## Coverage
 
+| Deliverable | Where |
+| --- | --- |
+| AI usage | [reports/week-10/ai-usage.md](ai-usage.md) |
+
 ## Contribution
 
 ## Deviations
